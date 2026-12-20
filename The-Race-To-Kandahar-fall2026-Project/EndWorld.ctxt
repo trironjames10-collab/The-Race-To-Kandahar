@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=EndWorld
+comment0.text=\ \r\n\ Shows\ the\ finished\ game's\ result\ and\ allows\ the\ player\ to\ start\ again.\ \r\n\ \r\n\ A\ few\ notes\ about\ our\ architecture\:\r\n\ Clear\ responsibilities\:\ shows\ the\ outcome,\ score/rating,\ and\ overall\ best,\r\n\ requests\ saving,\ and\ offers\ restart;\ has\ the\ existing\ manager\ reference.\r\n\ High\ cohesion\:\ everything\ here\ supports\ the\ results\ screen.\r\n\ Low\ coupling\:\ gets\ results\ and\ requests\ saving\ through\ GameManager's\ public\r\n\ methods,\ so\ it\ doesn't\ need\ to\ use\ UserInfo\ directly.\r\n\ Separation\ of\ concerns\:\ presents\ the\ result;\ leaves\ match\ rules\ and\ saved\r\n\ score\ updates\ to\ GameManager.\ Restart\ creates\ a\ fresh\ CrabWorld.\r\n\r\n\ @author\ Triron@email.sc.edu\r\n\ @version\ \ \ \ \ \ \ \ \ \ \ \ \r\n
+comment1.params=myGameManager
+comment1.target=EndWorld(GameManager)
+comment1.text=\r\n\ Initializes\ a\ newly-instantiated\ `EndWorld`\ object.\r\n\ This\ constructor\ initializes\ the\r\n\ object\ as\ part\ of\ creating\ it.\r\n\ It\ doesn't\ keep\ running\ once\ per\ frame\!\ (This\r\n\ stands\ in\ contrast\ to\ the\ `act`\ method,\ which\ \r\n\ begins\ executing\ once\ the\ game\ is\ running,\ and\ \r\n\ executes\ once\ per\ "animation\ frame")\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Specifies\ what\ occurs\ during\ each\ "frame"\ of\ gameplay\r\n\ while\ this\ world\ is\ active.\ In\ this\ particular\ version,\r\n\ we\ simply\ check\ for\ the\ "enter"\ key\ to\ be\ pressed,\ at\ \r\n\ which\ point\ we\ reset\ the\ game\ by\ loading\ a\ fresh\ new\ instance\r\n\ of\ the\ original\ stage\ (`CrabWorld`).\ \r\n\ \r\n\ Note\ that\ in\ this\ case,\ the\ call\ to\ the\ CrabWorld\ constructor\r\n\ (i.e.,\ 'new\ CrabWorld()`)\ is\ NOT\ passing\ a\ reference\ to\r\n\ the\ current\ `GameManager`\ object\ as\ an\ argument.\ This\ makes\ sense\ \r\n\ because\ we\ are\ "resetting"\ the\ match.\ The\ overloaded\ 1-arg\ constructor\r\n\ already\ exists,\ but\ simply\ passing\ the\ old\ manager\ would\ keep\ its\r\n\ WON\ or\ LOST\ state\ and\ send\ us\ right\ back\ here\!\r\n\ If\ we\ later\ want\ to\ keep\ selected\ data\ (like\ the\ NFC\ flag),\ we\ could\r\n\ copy\ those\ values\ into\ a\ fresh\ GameManager.\ Reusing\ the\ old\ one\ would\r\n\ require\ resetting\ its\ ma\ tch\ state,\ countdown,\ counters,\ AND\ started\r\n\ flag.\ For\ now,\ a\ fresh\ manager\ gives\ us\ a\ fresh\ match.\r\n
+comment3.params=
+comment3.target=void\ started()
+comment4.params=
+comment4.target=void\ stopped()
+numComments=5

@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Villain
+comment0.text=\r\n\ A\ Villain\ wanders\ around\ the\ Garden\ and\ Mosque\ and\ captures\ and\ defeates\ Hero's\r\n\ \r\n\ A\ few\ notes\ about\ how\ this\ class\ follows\ good\ software\ architecture\ practices\:\r\n\ \r\n\ 1)\ Clear\ responsibilities\:\ handles\ wandering,\ appearance,\ and\ defeating\ the\ hero;\r\n\ \ \ \ \ has\ front\ and\ side\ image\ and\ a\ Gamemanager\ reference.\r\n\ 2)\ High\ cohesion\:\ its\ methods\ all\ work\ together\ to\ control\ this\ actor.\r\n\ 3)\ Low\ coupling\:\ searches\ for\ the\ Hero\ without\ having\ a\ reference\ to\ the\ Hero\ class.\r\n\ 4)\ Seperation\ of\ concerns\:\ reports\ when\ it\ defeats\ a\ hero;\ leaves\ deciding\ the\ outcome\ \r\n\ \ \ \ and\ what\ further\ actions\ will\ be\ taken\ next\ to\ other\ classes.\r\n\ \r\n\ @author\ (Triron@email.sc.edu)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=myGameManager
+comment1.target=Villain(GameManager)
+comment1.text=CONSTRUCTOR
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Specifies\ what\ the\ Villain\ does\ during\ each\ "frame"\ of\ gameplay\r\n\ while\ this\ world\ is\ active\r\n
+comment3.params=
+comment3.target=void\ switchImage()
+comment3.text=\r\n\ Switch\ between\ Villain\ image1\ and\ image\ 2.\r\n
+comment4.params=
+comment4.target=void\ randomTurn()
+comment4.text=\r\n\ Turn\ the\ Villain\ by\ up\ to\ 45\ degrees,\ ten\ percent\ of\ the\ time.\ \r\n
+comment5.params=
+comment5.target=void\ randomTurnTowardsCenter()
+comment5.text=\r\n\ Causes\ the\ Villain\ to\ infrequently\ turn\ towards\ the\ center\ \r\n\ of\ the\ screen.\r\n
+comment6.params=
+comment6.target=void\ turnAtEdge()
+comment6.text=\r\n\ Causes\ the\ Villain\ to\ turn\ by\ a\ numerical\ amount\ \ \ \ \ \ \ \r\n\ if\ it\ is\ in\ contact\ with\ the\ edge\ of\ the\ screen.\r\n
+numComments=7

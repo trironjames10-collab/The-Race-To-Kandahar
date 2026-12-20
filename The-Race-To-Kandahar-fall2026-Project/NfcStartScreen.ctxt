@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=NfcStartScreen
+comment0.text=\r\n\ This\ is\ the\ title\ screen\ for\ the\ "The\ Race\ to\ Kandahar"\ game.\ It\ allows\ the\ player\ to\r\n\ launch\ the\ game\ by\ plugging\ in\ an\ ACR122U\ smart\ card\ reader\ and\ placing\r\n\ a\ compatible\ NFC\ tag\ or\ card\ in\ contact\ with\ the\ reader.\ If\ the\ NFC\ tag\ is\ \r\n\ recognized,\ the\ instance\ variable\ `nfcFeaturesEnabled`\ will\ be\ set\ to\ `true`\ in\ the\r\n\ `GameManager`\ object,\ which\ will\ be\ passed\ to\ an\ overloaded\ `Garden`\ \r\n\ constructor\ so\ that\ the\ data\ are\ persistent\ within\ the\ game\ itself.\r\n\ \r\n\ @author\ Triron@email.sc.edu\r\n\ @version\ \r\n
+comment1.params=
+comment1.target=NfcStartScreen()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ NfcStartScreen.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Special\ note\:\ this\ `act`\ method\ is\ designed\ to\ require\ the\ game\r\n\ to\ be\ running\ (started)\ before\ the\ smart\ card\ reader\ can\ be\ checked\r\n
+comment3.params=
+comment3.target=void\ start()
+comment3.text=\r\n\ This\ is\ our\ own\ one-time\ setup\ method,\ called\ on\ the\ first\ act().\r\n\ It\ doesn't\ magically\ guarantee\ that\ ALL\ objects\ have\ been\ initialized\!\r\n\ We\ still\ need\ to\ make\ sure\ each\ object\ we\ use\ actually\ exists.\r\n\ Here,\ myGameManager\ was\ already\ constructed\ above,\ so\ its\ setter\r\n\ could\ also\ safely\ be\ called\ from\ the\ constructor.\ This\ start()\ method\r\n\ just\ groups\ the\ setup\ that\ we've\ chosen\ to\ do\ on\ the\ first\ act().\r\n
+comment4.params=
+comment4.target=void\ checkForNfcConnection()
+comment4.text=\r\n\ This\ method\ checks\ for\ a\ connected\ NFC\ smart\ card\ reader\r\n\ and,\ if\ a\ reader\ is\ found,\ checks\ whether\ a\ tag/card\ is\ present\ NOW.\r\n\ No\ card?\ Return\ and\ try\ again\ on\ another\ act(),\ rather\ than\ waiting\ here.\r\n\ A\ successful\ read\ doesn't\ require\ the\ player\ to\ remove\ the\ card.\r\n
+comment5.params=
+comment5.target=boolean\ isNfcFeaturesEnabled()
+numComments=6

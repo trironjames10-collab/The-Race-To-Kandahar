@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Mosque
+comment0.text=\r\n\ \r\n\ @author\ (Triron@email.sc.edu)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Mosque()
+comment1.text=\r\n\ Constructor\ that\ creates\ a\ new\ GameManager\ for\ the\ world.\r\n
+comment2.params=gm
+comment2.target=Mosque(GameManager)
+comment2.text=\r\n\ Constructor\ that\ references\ to\ the\ game\ manager.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ Specifies\ what\ happens\ during\ each\ "frame"\ \r\n\ while\ the\ Mosque\ world\ is\ active\r\n\ Adapted\ from\ little-crab-enhanced-fall2026-withNFC\r\n
+comment4.params=
+comment4.target=GameManager\ getReferenceToCurrentGameManager()
+comment4.text=\r\n\ References\ to\ the\ gamemanager\ to\ the\ current\ game\ manager\r\n
+comment5.params=
+comment5.target=void\ prepare()
+comment5.text=\r\n\ Prepares\ all\ of\ the\ actor\ objects\ and\ messages\ that\ will\ appear\r\n\ within\ the\ Mosque\ world.\r\n
+comment6.params=
+comment6.target=void\ showStatus()
+comment6.text=\r\n\ Displays\ the\ timeLeft,\ messages\ collected,\ lives\ remaining,\ and\ another\ message\ \r\n\ within\ the\ Mosque\ world\r\n
+numComments=7

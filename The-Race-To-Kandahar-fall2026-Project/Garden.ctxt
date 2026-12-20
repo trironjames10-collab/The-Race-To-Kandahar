@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=Garden
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Garden\ here.\r\n\ \r\n\ @author\ (Triron@email.sc.edu)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Garden()
+comment1.text=CONSTRUCTORS
+comment2.params=myGameManager
+comment2.target=Garden(GameManager)
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ Specifies\ what\ happens\ during\ each\ "frame"\ \r\n\ while\ the\ Garden\ world\ is\ active\r\n\ Adapted\ from\ little-crab-enhanced-fall2026-withNFC\r\n
+comment4.params=
+comment4.target=void\ prepare()
+comment4.text=\r\n\ This\ method\ prepares\ the\ Garden\ world\ with\ all\ of\ the\ objects\ that\ need\ \r\n\ to\ be\ placed\ in\ the\ world.\ \ \r\n
+comment5.params=
+comment5.target=void\ showStatus()
+comment5.text=\r\n\ This\ method\ displays\ the\ time\ left,\ Hero\ state,\ lives\ remaining,\ \r\n\ and\ a\ message\ at\ the\ bottom\ of\ the\ screen.\r\n
+comment6.params=
+comment6.target=void\ started()
+comment6.text=\r\n\ Starts\ the\ background\ music.\r\n
+comment7.params=
+comment7.target=void\ stopped()
+comment7.text=\r\n\ Pauses\ the\ background\ music.\r\n
+numComments=8

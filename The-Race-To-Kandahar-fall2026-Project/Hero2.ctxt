@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Hero2
+comment0.text=\r\n\ This\ is\ a\ Hero.\ The\ purpose\ of\ the\ Hero\ is\ to\ collect\r\n\ messages\ and\ avoid\ vil\r\n\ \r\n\ @author\ (Triron@email.sc.edu)\r\n\ @version\ (10/22/26)\r\n
+comment1.params=gm
+comment1.target=Hero2(GameManager)
+comment1.text=\r\n\ Initializes\ a\ newly-instantiated\ Hero\ object\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Act\ -\ do\ whatever\ the\ Hero\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+comment3.params=
+comment3.target=void\ switchImage()
+comment4.params=myGameManager
+comment4.target=void\ checkMessageCollected(GameManager)
+comment4.text=\r\n\ Adapted\ from\ the\ WhiteCell\ world\ within\ the\ Bloodstream\ class\r\n\ Check\ whether\ Hero\ is\ touching\ message\r\n\ If\ so\ collect\ message\r\n
+comment5.params=
+comment5.target=int\ getMessagesCollected()
+comment6.params=
+comment6.target=int\ getLivesRemaining()
+comment7.params=
+comment7.target=void\ randomTurn()
+comment8.params=
+comment8.target=void\ randomTurnTowardsCenter()
+comment9.params=
+comment9.target=void\ turnAtEdge()
+numComments=10
